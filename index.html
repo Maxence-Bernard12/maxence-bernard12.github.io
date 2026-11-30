@@ -2,10 +2,519 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>furinoxi - Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maxence Bernard — Portfolio</title>
+  <meta name="description" content="Portfolio de Maxence Bernard, étudiant en BUT MMI parcours Game Developer : développement, infographie et projets personnels.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Maxence Bernard - furinoxi</h1>
-  <p>Étudiant BUT MMI, parcours Game Developer.</p>
+
+  <header class="entete">
+    <div class="conteneur">
+      <a href="#accueil" class="logo">Maxence Bernard</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav" id="nav">
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#dev">Développement</a></li>
+        <li><a href="#infographie">Infographie</a></li>
+        <li><a href="#perso">Projets perso</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="accueil" id="accueil">
+      <div class="conteneur">
+        <div>
+          <p class="surtitre">Portfolio — BUT MMI Vichy</p>
+          <h1>Maxence<br>Bernard</h1>
+          <p class="accroche">Étudiant en 3<sup>e</sup> année de BUT MMI, parcours Game Developer. Je conçois des jeux vidéo, je développe des sites web et je réalise des contenus visuels.</p>
+          <div class="boutons">
+            <a href="#dev" class="bouton bouton-plein">Voir mes projets</a>
+            <a href="#contact" class="bouton bouton-vide">Me contacter</a>
+          </div>
+        </div>
+        <div class="photo">
+          <img src="images/maxence.jpg" alt="Portrait de Maxence Bernard">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apropos">
+      <div class="conteneur">
+        <div class="entete-section apparait">
+          <div>
+            <span class="numero">00</span>
+            <h2>À propos</h2>
+          </div>
+        </div>
+        <div class="apropos apparait">
+          <div class="apropos-texte">
+            <p>Je suis étudiant en troisième année de BUT Métiers du Multimédia et de l'Internet à Vichy, dans le parcours Game Developer.</p>
+            <p>Mon objectif est de travailler dans le game design. J'aime imaginer des mécaniques de jeu, les écrire dans un GDD, puis les rendre réelles dans Unity.</p>
+            <p>À côté du jeu vidéo, je développe des sites web (front et back) et je réalise des vidéos, des animations et de la retouche photo.</p>
+          </div>
+          <div class="competences">
+            <div>
+              <h3>Game design</h3>
+              <ul class="puces">
+                <li>Unity</li>
+                <li>C#</li>
+                <li>Game Design Document</li>
+                <li>Level design</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Développement</h3>
+              <ul class="puces">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>MySQL</li>
+                <li>React</li>
+                <li>Symfony</li>
+                <li>WordPress</li>
+                <li>Java</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Infographie</h3>
+              <ul class="puces">
+                <li>After Effects</li>
+                <li>Montage vidéo</li>
+                <li>Lightroom</li>
+                <li>Blender</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="dev">
+      <div class="conteneur">
+        <div class="entete-section apparait">
+          <div>
+            <span class="numero">01</span>
+            <h2>Développement</h2>
+          </div>
+          <p>Sites web, applications et jeux vidéo réalisés en cours et en stage.</p>
+        </div>
+
+        <div class="grille">
+
+          <article class="carte apparait">
+            <div class="carte-image"><img src="images/sae402-menu.jpg" alt="Menu du jeu Unity de la SAE 402"></div>
+            <div class="carte-contenu">
+              <div class="carte-meta"><span class="badge">SAE 402</span><span>Mai – juin 2026</span></div>
+              <h3>Jeu vidéo Unity sur le thème de la lumière</h3>
+              <p>Game design complet, level design et menus d'un jeu réalisé en duo.</p>
+              <ul class="outils"><li>Unity</li><li>C#</li><li>Game design</li></ul>
+              <button class="voir" data-fenetre="f-sae402">Voir le projet</button>
+            </div>
+          </article>
+
+          <article class="carte apparait">
+            <div class="carte-texte-seul"><strong>Namus</strong><span>Puzzle game 3D — en cours</span></div>
+            <div class="carte-contenu">
+              <div class="carte-meta"><span class="badge">SAÉ</span><span>En cours</span></div>
+              <h3>Namus, puzzle game 3D en équipe</h3>
+              <p>Un chat voyage de planète en planète avec un pistolet à billes aux pouvoirs différents.</p>
+              <ul class="outils"><li>Unity</li><li>C#</li><li>UI Toolkit</li><li>GDD</li></ul>
+              <button class="voir" data-fenetre="f-namus">Voir le projet</button>
+            </div>
+          </article>
+
+          <article class="carte apparait">
+            <div class="carte-image"><img src="images/sae401-video.jpg" alt="Jeu web de la SAE 401"></div>
+            <div class="carte-contenu">
+              <div class="carte-meta"><span class="badge">SAE 401</span><span>Avril – mai 2026</span></div>
+              <h3>Jeu web pour une marque de ruches</h3>
+              <p>Un jeu intégré à un site WordPress, avec les scores enregistrés en base de données.</p>
+              <ul class="outils"><li>JavaScript</li><li>PHP</li><li>MySQL</li><li>WordPress</li></ul>
+              <button class="voir" data-fenetre="f-sae401">Voir le projet</button>
+            </div>
+          </article>
+
+          <article class="carte apparait">
+            <div class="carte-image"><img src="images/stage-site.jpg" alt="Site du photographe Christophe Darblet"></div>
+            <div class="carte-contenu">
+              <div class="carte-meta"><span class="badge">Stage</span><span>Février – mars 2026</span></div>
+              <h3>Site vitrine pour un photographe de mariage</h3>
+              <p>Site réalisé en stage chez Christophe Darblet, photographe à Vichy.</p>
+              <ul class="outils"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>SEO</li></ul>
+              <button class="voir" data-fenetre="f-stage-site">Voir le projet</button>
+            </div>
+          </article>
+
+          <article class="carte apparait">
+            <div class="carte-image"><img src="images/sae301-partie.jpg" alt="Application web Yams"></div>
+            <div class="carte-contenu">
+              <div class="carte-meta"><span class="badge">SAE 301</span><span>Déc. 2025 – janv. 2026</span></div>
+              <h3>Application web pour jouer au Yams</h3>
+              <p>Un Yams multijoueur sur un même ordinateur, avec comptes et scores.</p>
+              <ul class="outils"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>HTML / CSS</li></ul>
+              <button class="voir" data-fenetre="f-sae301">Voir le projet</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sombre" id="infographie">
+      <div class="conteneur">
+        <div class="entete-section apparait">
+          <div>
+            <span class="numero">02</span>
+            <h2>Infographie</h2>
+          </div>
+          <p>Vidéo, animation, photographie et modélisation 3D.</p>
+        </div>
+
+        <div class="grille">
+
+          <article class="carte apparait">
+            <div class="carte-image"><img src="images/sae303-video.jpg" alt="Vidéo de la SAE 303"></div>
+            <div class="carte-contenu">
+              <div class="carte-meta"><span class="badge">SAE 303</span><span>Sept. – oct. 2025</span></div>
+              <h3>Vidéo walk and talk et logos animés</h3>
+              <p>Une vidéo sur l'engagement écologique des jeunes, d'après une étude de l'ADEME.</p>
+              <ul class="outils"><li>After Effects</li><li>Montage</li><li>Fond vert</li><li>Écriture</li></ul>
+              <button class="voir" data-fenetre="f-sae303">Voir le projet</button>
+            </div>
+          </article>
+
+          <article class="carte apparait">
+            <div class="carte-image"><img src="images/sae302-video.jpg" alt="Vidéo de présentation du BUT MMI"></div>
+            <div class="carte-contenu">
+              <div class="carte-meta"><span class="badge">SAE 302</span><span>Nov. – déc. 2025</span></div>
+              <h3>Campagne plurimédia pour le BUT MMI</h3>
+              <p>Un site web, une vidéo de présentation et un flyer en espagnol.</p>
+              <ul class="outils"><li>Vidéo</li><li>WordPress</li><li>Print</li></ul>
+              <button class="voir" data-fenetre="f-sae302">Voir le projet</button>
+            </div>
+          </article>
+
+          <article class="carte apparait">
+            <div class="carte-image"><img src="images/stage-studio-2.jpg" alt="Studio photo pendant le stage"></div>
+            <div class="carte-contenu">
+              <div class="carte-meta"><span class="badge">Stage</span><span>Février – mars 2026</span></div>
+              <h3>Prise de vue et post-production photo</h3>
+              <p>Préparation du studio, éclairage et retouche chez un photographe professionnel.</p>
+              <ul class="outils"><li>Lightroom</li><li>Éclairage studio</li></ul>
+              <button class="voir" data-fenetre="f-stage-photo">Voir le projet</button>
+            </div>
+          </article>
+
+          <article class="carte apparait">
+            <div class="carte-texte-seul"><strong>3D</strong><span>Modélisation et texturing</span></div>
+            <div class="carte-contenu">
+              <div class="carte-meta"><span class="badge">Cours</span><span>2026</span></div>
+              <h3>Modélisation 3D sous Blender</h3>
+              <p>Personnage, objets et décors modélisés et texturés en cours.</p>
+              <ul class="outils"><li>Blender</li><li>Texturing</li><li>Particules</li></ul>
+              <button class="voir" data-fenetre="f-blender">Voir le projet</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="perso">
+      <div class="conteneur">
+        <div class="entete-section apparait">
+          <div>
+            <span class="numero">03</span>
+            <h2>Projets perso</h2>
+          </div>
+          <p>Ce que je crée sur mon temps libre, entre game design et développement.</p>
+        </div>
+
+        <div class="grille">
+
+          <article class="carte apparait">
+            <div class="carte-texte-seul"><strong>Insight UHC</strong><span>Mode de jeu Minecraft</span></div>
+            <div class="carte-contenu">
+              <div class="carte-meta"><span class="badge">Perso</span><span>En cours</span></div>
+              <h3>Insight UHC, un mode de jeu d'enquête</h3>
+              <p>Un mode compétitif Minecraft avec des factions et des rôles inspirés de figures célèbres.</p>
+              <ul class="outils"><li>Game design</li><li>Java</li><li>Spigot</li><li>Maven</li></ul>
+              <button class="voir" data-fenetre="f-insight">Voir le projet</button>
+            </div>
+          </article>
+
+          <article class="carte apparait">
+            <div class="carte-texte-seul"><strong>NoxiAPI</strong><span>Plugin Minecraft</span></div>
+            <div class="carte-contenu">
+              <div class="carte-meta"><span class="badge">Perso</span><span>2026</span></div>
+              <h3>NoxiAPI, une base pour mes modes de jeu</h3>
+              <p>Un plugin Java qui sert de fondation commune à mes modes de jeu Minecraft.</p>
+              <ul class="outils"><li>Java</li><li>Spigot 1.8.8</li><li>IntelliJ</li><li>Maven</li></ul>
+              <button class="voir" data-fenetre="f-noxiapi">Voir le projet</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="conteneur apparait">
+        <h2>Travaillons<br>ensemble</h2>
+        <p>Je recherche un stage en game design. Un projet, une question ? N'hésitez pas à me contacter.</p>
+        <div class="boutons">
+          <a href="bernardmaxence1208@gmail.com" class="bouton bouton-plein">M'envoyer un e-mail</a>
+          <a href="https://github.com/Maxence-Bernard12" target="_blank" rel="noopener" class="bouton bouton-vide">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <span>© <span id="annee">2026</span> Maxence Bernard</span>
+      <span>BUT MMI — IUT de Vichy</span>
+    </div>
+  </footer>
+
+
+  <dialog id="f-sae402">
+    <div class="fenetre">
+      <button class="fermer" aria-label="Fermer">×</button>
+      <div class="carte-meta"><span class="badge">SAE 402</span><span>20/05/2026 – 23/06/2026</span></div>
+      <h3>Jeu vidéo Unity sur le thème de la lumière</h3>
+      <p>Développer et concevoir un jeu vidéo en équipe de deux, avec Unity et sur le thème imposé de la lumière.</p>
+      <h4>Ce que j'ai fait</h4>
+      <ul class="liste">
+        <li>Le game design complet du jeu.</li>
+        <li>Le level design entier d'un niveau.</li>
+        <li>Les menus visibles en jeu.</li>
+        <li>Plusieurs monstres et leurs attaques.</li>
+      </ul>
+      <h4>Bilan</h4>
+      <p>Le game design est le domaine dans lequel je veux travailler, cette partie s'est donc faite naturellement. J'ai appris à mieux maîtriser Unity. Le manque de temps m'a obligé à réduire certaines idées : à l'avenir, je dimensionnerai mieux mes projets par rapport au temps disponible.</p>
+      <div class="galerie">
+        <a href="images/sae402-menu.jpg" target="_blank"><img src="images/sae402-menu.jpg" alt="Menu principal du jeu"></a>
+        <a href="images/sae402-niveau.jpg" target="_blank"><img src="images/sae402-niveau.jpg" alt="Niveau en construction dans Unity"></a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="f-namus">
+    <div class="fenetre">
+      <button class="fermer" aria-label="Fermer">×</button>
+      <div class="carte-meta"><span class="badge">SAÉ</span><span>En cours — soutenance en février 2027</span></div>
+      <h3>Namus, puzzle game 3D</h3>
+      <p>Un puzzle game 3D au style cartoon, réalisé en équipe de cinq sur le thème des sphères. Le joueur incarne Milo, un chat de l'espace qui voyage de planète en planète pour les réparer. Son pistolet tire des billes aux effets différents : activer des mécanismes, figer les alentours, retirer la gravité…</p>
+      <h4>Ce que je fais</h4>
+      <ul class="liste">
+        <li>La définition des règles du jeu et de la narration, avec une autre membre de l'équipe.</li>
+        <li>Le menu principal sous Unity avec UI Toolkit, avec un vaisseau animé qui fonce vers la planète au lancement.</li>
+        <li>Le menu des options (langue et son).</li>
+      </ul>
+      <p class="note">Projet en cours de réalisation, les visuels arrivent bientôt.</p>
+    </div>
+  </dialog>
+
+  <dialog id="f-sae401">
+    <div class="fenetre">
+      <button class="fermer" aria-label="Fermer">×</button>
+      <div class="carte-meta"><span class="badge">SAE 401</span><span>21/04/2026 – 19/05/2026</span></div>
+      <h3>Jeu web pour une marque de ruches</h3>
+      <p>Réaliser en équipe un jeu intégré à un site web, en lien avec une marque de ruches, en respectant un thème imposé et des objectifs de communication. Les scores des joueurs devaient être stockés dans une base de données.</p>
+      <h4>Ce que j'ai fait</h4>
+      <ul class="liste">
+        <li>Le jeu en HTML, CSS, JavaScript et PHP, avec une base de données MySQL.</li>
+        <li>L'hébergement du site sur une machine virtuelle.</li>
+        <li>Le transfert du site WordPress de mes camarades vers ma propre installation, avec le jeu intégré.</li>
+      </ul>
+      <h4>Bilan</h4>
+      <p>Le jeu est ludique et accessible, avec un bon équilibre entre amusement et difficulté, et il a été livré dans les délais. La prochaine fois, je passerai plus de temps sur la partie graphique pour des visuels plus attractifs.</p>
+      <div class="galerie">
+        <a href="images/sae401-video.jpg" target="_blank"><img src="images/sae401-video.jpg" alt="Écran du jeu"></a>
+      </div>
+      <p class="note">Le site était hébergé en local : une vidéo montre le fonctionnement du jeu.</p>
+    </div>
+  </dialog>
+
+  <dialog id="f-stage-site">
+    <div class="fenetre">
+      <button class="fermer" aria-label="Fermer">×</button>
+      <div class="carte-meta"><span class="badge">Stage</span><span>02/02/2026 – 29/03/2026</span></div>
+      <h3>Site vitrine — Christophe Darblet photographe</h3>
+      <p>Réaliser un site vitrine consacré uniquement aux photos de mariage, bien référencé grâce aux bons mots-clés et adapté à la demande du photographe.</p>
+      <h4>Ce que j'ai fait</h4>
+      <ul class="liste">
+        <li>Un site en HTML, CSS et JavaScript, à la fois esthétique et performant.</li>
+        <li>L'intégration claire de toutes les informations demandées.</li>
+        <li>L'ajout d'éléments multimédias, comme une musique de fond.</li>
+      </ul>
+      <h4>Bilan</h4>
+      <p>Le référencement (SEO) a été la partie la plus difficile. Elle m'a fait découvrir les outils de Google pour améliorer la visibilité d'un site. Sur mes prochains projets, je soignerai davantage l'optimisation et les temps de chargement.</p>
+      <div class="galerie">
+        <a href="images/stage-site.jpg" target="_blank"><img src="images/stage-site.jpg" alt="Page d'accueil du site"></a>
+      </div>
+      <div class="liens">
+        <a href="https://photographe-vichy-mariage.com/index.html" target="_blank" rel="noopener" class="bouton bouton-plein">Voir le site</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="f-sae301">
+    <div class="fenetre">
+      <button class="fermer" aria-label="Fermer">×</button>
+      <div class="carte-meta"><span class="badge">SAE 301</span><span>17/12/2025 – 29/01/2026</span></div>
+      <h3>Application web pour jouer au Yams</h3>
+      <p>Réaliser en équipe un site web permettant de jouer au Yams à plusieurs sur un même ordinateur, et gérer sa communication. Une base de données devait stocker les comptes et les scores des joueurs.</p>
+      <h4>Ce que j'ai fait</h4>
+      <ul class="liste">
+        <li>Un site en HTML, CSS, JavaScript et PHP.</li>
+        <li>Le back-end complet avec MySQL.</li>
+        <li>Des fonctionnalités qui rendent la partie simple et rapide à lire.</li>
+      </ul>
+      <h4>Bilan</h4>
+      <p>Ce projet a renforcé mes compétences en back-end et en front-end. J'aurais pu étendre l'affichage des points possibles à toutes les cases. À l'avenir, je ferai tester le site à plus de personnes pour trouver les problèmes auxquels je n'aurais pas pensé.</p>
+      <div class="galerie">
+        <a href="images/sae301-accueil.jpg" target="_blank"><img src="images/sae301-accueil.jpg" alt="Accueil du Yams"></a>
+        <a href="images/sae301-partie.jpg" target="_blank"><img src="images/sae301-partie.jpg" alt="Partie en cours"></a>
+        <a href="images/sae301-scores.jpg" target="_blank"><img src="images/sae301-scores.jpg" alt="Tableau des scores"></a>
+      </div>
+      <div class="liens">
+        <a href="https://scep.prox.dsi.uca.fr/vm-iutvy-mmiweb-134/sae301/" target="_blank" rel="noopener" class="bouton bouton-plein">Voir le site</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="f-sae303">
+    <div class="fenetre">
+      <button class="fermer" aria-label="Fermer">×</button>
+      <div class="carte-meta"><span class="badge">SAE 303</span><span>17/09/2025 – 14/10/2025</span></div>
+      <h3>Vidéo walk and talk et logos animés</h3>
+      <p>Réaliser en équipe une vidéo au format walk and talk et plateau, ainsi que des logos animés avec After Effects. La vidéo présente une étude de l'ADEME de 2023 sur l'engagement écologique des jeunes.</p>
+      <h4>Ce que j'ai fait</h4>
+      <ul class="liste">
+        <li>L'écriture du script, partagé et finalisé avec l'équipe.</li>
+        <li>Le montage, avec l'utilisation d'un fond vert.</li>
+        <li>Des animations pour rendre les explications plus claires.</li>
+      </ul>
+      <h4>Bilan</h4>
+      <p>Grâce à une bonne gestion du temps et une bonne répartition des tâches, le projet s'est déroulé sans difficulté. Mes compétences en post-production ont beaucoup progressé.</p>
+      <div class="galerie">
+        <a href="images/sae303-video.jpg" target="_blank"><img src="images/sae303-video.jpg" alt="Extrait de la vidéo"></a>
+        <a href="images/sae303-script.jpg" target="_blank"><img src="images/sae303-script.jpg" alt="Script de la vidéo"></a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="f-sae302">
+    <div class="fenetre">
+      <button class="fermer" aria-label="Fermer">×</button>
+      <div class="carte-meta"><span class="badge">SAE 302</span><span>04/11/2025 – 11/12/2025</span></div>
+      <h3>Campagne plurimédia pour le BUT MMI</h3>
+      <p>Réaliser un site web sous WordPress, une vidéo de présentation et un flyer en espagnol pour présenter le BUT MMI. Avec plusieurs livrables, il fallait de l'organisation et un vrai esprit d'équipe.</p>
+      <h4>Ce que j'ai fait</h4>
+      <ul class="liste">
+        <li>Le site WordPress, avec certains éléments codés moi-même en HTML, CSS et JavaScript.</li>
+        <li>La recherche des informations sur le BUT MMI pour le site et le script de la vidéo.</li>
+        <li>La post-production de la vidéo.</li>
+      </ul>
+      <h4>Bilan</h4>
+      <p>J'ai appris à bien utiliser WordPress. Des tensions dans l'équipe m'ont appris à être prêt à reprendre le travail d'un autre en peu de temps. La prochaine fois, je préparerai mieux mes plans de tournage.</p>
+      <div class="galerie">
+        <a href="images/sae302-video.jpg" target="_blank"><img src="images/sae302-video.jpg" alt="Vidéo de présentation"></a>
+        <a href="images/sae302-site.jpg" target="_blank"><img src="images/sae302-site.jpg" alt="Site WordPress"></a>
+        <a href="images/sae302-flyer.jpg" target="_blank"><img src="images/sae302-flyer.jpg" alt="Flyer en espagnol"></a>
+      </div>
+      <div class="liens">
+        <a href="https://youtu.be/rBBSOQZtxXI" target="_blank" rel="noopener" class="bouton bouton-plein">Voir la vidéo</a>
+        <a href="https://scep.prox.dsi.uca.fr/ps-vm-iutvy-mmiweb-134/" target="_blank" rel="noopener" class="bouton bouton-vide">Voir le site</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="f-stage-photo">
+    <div class="fenetre">
+      <button class="fermer" aria-label="Fermer">×</button>
+      <div class="carte-meta"><span class="badge">Stage</span><span>02/02/2026 – 29/03/2026</span></div>
+      <h3>Prise de vue et post-production photo</h3>
+      <p>Assister le photographe Christophe Darblet pendant les prises de vue et effectuer des retouches en post-production.</p>
+      <h4>Ce que j'ai fait</h4>
+      <ul class="liste">
+        <li>La préparation du studio : éclairage, ombres et reflets.</li>
+        <li>Le développement et la retouche des photos avec Adobe Lightroom, un logiciel que j'ai appris pendant le stage.</li>
+      </ul>
+      <h4>Bilan</h4>
+      <p>J'ai appris à développer une image pour mettre en valeur l'essentiel et transmettre une ambiance. Je sais maintenant mieux adapter l'éclairage au sujet, à l'angle de vue et au résultat voulu, même si certaines situations complexes restent à travailler.</p>
+      <div class="galerie">
+        <a href="images/stage-studio-2.jpg" target="_blank"><img src="images/stage-studio-2.jpg" alt="Studio photo"></a>
+        <a href="images/stage-studio-1.jpg" target="_blank"><img src="images/stage-studio-1.jpg" alt="Installation du studio"></a>
+        <a href="images/stage-photo-2.jpg" target="_blank"><img src="images/stage-photo-2.jpg" alt="Photo produit d'un vinyle"></a>
+        <a href="images/stage-photo-1.jpg" target="_blank"><img src="images/stage-photo-1.jpg" alt="Photo produit d'un album"></a>
+        <a href="images/stage-photo-3.jpg" target="_blank"><img src="images/stage-photo-3.jpg" alt="Photo de vinyles"></a>
+        <a href="images/stage-photo-4.jpg" target="_blank"><img src="images/stage-photo-4.jpg" alt="Photo d'un saxophone"></a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="f-blender">
+    <div class="fenetre">
+      <button class="fermer" aria-label="Fermer">×</button>
+      <div class="carte-meta"><span class="badge">Cours</span><span>2026</span></div>
+      <h3>Modélisation 3D sous Blender</h3>
+      <p>Plusieurs projets de modélisation, de texturing et d'animation réalisés en cours.</p>
+      <h4>Projets</h4>
+      <ul class="liste">
+        <li><strong>Milo</strong> : mon personnage de chat astronaute, modélisé d'après mes propres dessins de face et de profil.</li>
+        <li><strong>Excalibur</strong> : une épée plantée dans un rocher.</li>
+        <li><strong>L'île au coffre</strong> : une petite île avec un coffre qui s'ouvre.</li>
+        <li><strong>Le tonneau</strong> : modélisation et texturing d'un objet.</li>
+        <li><strong>Le champignon</strong> : texture peinte à la main, avec des lucioles en particules qui volent autour.</li>
+      </ul>
+      <p class="note">Les rendus seront ajoutés prochainement.</p>
+    </div>
+  </dialog>
+
+  <dialog id="f-insight">
+    <div class="fenetre">
+      <button class="fermer" aria-label="Fermer">×</button>
+      <div class="carte-meta"><span class="badge">Perso</span><span>En cours</span></div>
+      <h3>Insight UHC</h3>
+      <p>Un mode de jeu compétitif pour Minecraft, basé sur l'enquête et le roleplay. Les joueurs sont répartis en factions et reçoivent des rôles inspirés de figures célèbres des XIX<sup>e</sup> et XX<sup>e</sup> siècles et de personnages de fiction : Sherlock Holmes, Hercule Poirot, Jeanne d'Arc, Victor Hugo…</p>
+      <h4>Ce que je fais</h4>
+      <ul class="liste">
+        <li>Le game design : l'écriture des rôles et des mécaniques de jeu.</li>
+        <li>Le développement du plugin en Java (Spigot 1.8.8) avec IntelliJ et Maven.</li>
+        <li>La documentation du mode pour les joueurs.</li>
+        <li>La recherche de joueurs pour tester le mode sur un serveur Discord.</li>
+      </ul>
+    </div>
+  </dialog>
+
+  <dialog id="f-noxiapi">
+    <div class="fenetre">
+      <button class="fermer" aria-label="Fermer">×</button>
+      <div class="carte-meta"><span class="badge">Perso</span><span>2026</span></div>
+      <h3>NoxiAPI</h3>
+      <p>Un plugin Minecraft (Spigot 1.8.8) qui sert de base commune à mes modes de jeu. Il gère ce qui revient dans chaque partie, comme le lancement d'une partie, et les autres plugins, comme Insight UHC, viennent s'y brancher.</p>
+      <h4>Ce que j'ai fait</h4>
+      <ul class="liste">
+        <li>La conception de l'API et son architecture.</li>
+        <li>Le développement en Java avec IntelliJ et Maven.</li>
+      </ul>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
 </body>
 </html>
