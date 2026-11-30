@@ -714,3 +714,40 @@ dialog::backdrop {
     margin: -14px -8px 0 0;
   }
 }
+
+.etudiant {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gris);
+  margin-bottom: 8px;
+}
+
+.etudiant::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.section-sombre .etudiant {
+  color: #9a9a9a;
+}
+
+.encart {
+  margin-top: 20px;
+  padding: 14px 18px;
+  border-left: 3px solid var(--noir);
+  background: #f3f3f0;
+  border-radius: 0 6px 6px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+.encart strong {
+  color: var(--noir);
+}
